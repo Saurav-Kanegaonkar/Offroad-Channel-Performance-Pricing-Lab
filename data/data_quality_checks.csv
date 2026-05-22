@@ -1,0 +1,73 @@
+entity_id,product_name,channel,check_name,result,severity,remediation
+SKU001-RET,Portal Gear Lifts 1,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU001-DEA,Portal Gear Lifts 1,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Review,Medium,Resolve guardrail before system update
+SKU001-MAR,Portal Gear Lifts 1,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU002-RET,Portal Gear Lifts 2,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU002-DEA,Portal Gear Lifts 2,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Review,Medium,Resolve guardrail before system update
+SKU002-MAR,Portal Gear Lifts 2,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU003-RET,Portal Gear Lifts 3,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU003-DEA,Portal Gear Lifts 3,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU003-MAR,Portal Gear Lifts 3,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU004-RET,Axles 1,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU004-DEA,Axles 1,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU004-MAR,Axles 1,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU005-RET,Axles 2,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU005-DEA,Axles 2,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU005-MAR,Axles 2,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU006-RET,Axles 3,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU006-DEA,Axles 3,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU006-MAR,Axles 3,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU007-RET,Tires and Wheels 1,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU007-DEA,Tires and Wheels 1,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU007-MAR,Tires and Wheels 1,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU008-RET,Tires and Wheels 2,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Review,Medium,Resolve guardrail before system update
+SKU008-DEA,Tires and Wheels 2,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Review,Medium,Resolve guardrail before system update
+SKU008-MAR,Tires and Wheels 2,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU009-RET,Tires and Wheels 3,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU009-DEA,Tires and Wheels 3,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Review,Medium,Resolve guardrail before system update
+SKU009-MAR,Tires and Wheels 3,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU010-RET,Suspension 1,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU010-DEA,Suspension 1,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU010-MAR,Suspension 1,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU011-RET,Suspension 2,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Review,Medium,Resolve guardrail before system update
+SKU011-DEA,Suspension 2,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU011-MAR,Suspension 2,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU012-RET,Suspension 3,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU012-DEA,Suspension 3,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU012-MAR,Suspension 3,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU013-RET,Protection 1,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU013-DEA,Protection 1,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU013-MAR,Protection 1,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU014-RET,Protection 2,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU014-DEA,Protection 2,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU014-MAR,Protection 2,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU015-RET,Protection 3,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU015-DEA,Protection 3,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU015-MAR,Protection 3,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU016-RET,Windshields 1,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Review,Medium,Resolve guardrail before system update
+SKU016-DEA,Windshields 1,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU016-MAR,Windshields 1,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU017-RET,Windshields 2,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU017-DEA,Windshields 2,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU017-MAR,Windshields 2,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU018-RET,Windshields 3,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Review,Medium,Resolve guardrail before system update
+SKU018-DEA,Windshields 3,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU018-MAR,Windshields 3,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU019-RET,Winches 1,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU019-DEA,Winches 1,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Review,Medium,Resolve guardrail before system update
+SKU019-MAR,Winches 1,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU020-RET,Winches 2,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU020-DEA,Winches 2,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU020-MAR,Winches 2,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU021-RET,Winches 3,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU021-DEA,Winches 3,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Review,Medium,Resolve guardrail before system update
+SKU021-MAR,Winches 3,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU022-RET,Drivetrain 1,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Review,Medium,Resolve guardrail before system update
+SKU022-DEA,Drivetrain 1,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU022-MAR,Drivetrain 1,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU023-RET,Drivetrain 2,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU023-DEA,Drivetrain 2,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU023-MAR,Drivetrain 2,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU024-RET,Drivetrain 3,Retail DTC,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU024-DEA,Drivetrain 3,Dealer,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed
+SKU024-MAR,Drivetrain 3,Marketplace,"Cost, MAP, competitor price, and channel rule completeness",Pass,Low,No action needed

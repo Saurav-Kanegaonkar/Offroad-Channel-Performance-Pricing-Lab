@@ -1,0 +1,73 @@
+entity_id,product_name,category,channel,competitor_price_index,market_pressure,promo_intensity,channel_conflict_score,watch_reason
+SKU001-RET,Portal Gear Lifts 1,Portal Gear Lifts,Retail DTC,0.9679,Balanced,Normal,0.1944,Monitor
+SKU001-DEA,Portal Gear Lifts 1,Portal Gear Lifts,Dealer,0.8832,Low,Normal,0.3626,Margin leakage
+SKU001-MAR,Portal Gear Lifts 1,Portal Gear Lifts,Marketplace,1.0866,High,High,0.42,Monitor
+SKU002-RET,Portal Gear Lifts 2,Portal Gear Lifts,Retail DTC,1.0441,Balanced,Normal,0.18,Monitor
+SKU002-DEA,Portal Gear Lifts 2,Portal Gear Lifts,Dealer,1.045,Balanced,Normal,0.31,Monitor
+SKU002-MAR,Portal Gear Lifts 2,Portal Gear Lifts,Marketplace,0.963,Balanced,Normal,0.4366,Monitor
+SKU003-RET,Portal Gear Lifts 3,Portal Gear Lifts,Retail DTC,0.933,Low,Normal,0.2102,Monitor
+SKU003-DEA,Portal Gear Lifts 3,Portal Gear Lifts,Dealer,0.9575,Low,Normal,0.3291,Margin leakage
+SKU003-MAR,Portal Gear Lifts 3,Portal Gear Lifts,Marketplace,0.9908,Balanced,Normal,0.4241,Monitor
+SKU004-RET,Axles 1,Axles,Retail DTC,0.9666,Balanced,Normal,0.195,Monitor
+SKU004-DEA,Axles 1,Axles,Dealer,1.07,High,Normal,0.31,Monitor
+SKU004-MAR,Axles 1,Axles,Marketplace,1.011,Balanced,Normal,0.42,Monitor
+SKU005-RET,Axles 2,Axles,Retail DTC,1.0689,High,Normal,0.18,Monitor
+SKU005-DEA,Axles 2,Axles,Dealer,1.0472,Balanced,Normal,0.31,Monitor
+SKU005-MAR,Axles 2,Axles,Marketplace,1.1199,High,Normal,0.42,Monitor
+SKU006-RET,Axles 3,Axles,Retail DTC,0.9816,Balanced,Normal,0.1883,Monitor
+SKU006-DEA,Axles 3,Axles,Dealer,1.0036,Balanced,Normal,0.31,Monitor
+SKU006-MAR,Axles 3,Axles,Marketplace,0.9494,Low,Normal,0.4428,Channel conflict
+SKU007-RET,Tires and Wheels 1,Tires and Wheels,Retail DTC,1.0303,Balanced,Normal,0.18,Monitor
+SKU007-DEA,Tires and Wheels 1,Tires and Wheels,Dealer,0.9536,Low,Normal,0.3309,Margin leakage
+SKU007-MAR,Tires and Wheels 1,Tires and Wheels,Marketplace,1.0205,Balanced,Normal,0.42,Monitor
+SKU008-RET,Tires and Wheels 2,Tires and Wheels,Retail DTC,1.0757,High,Normal,0.18,Monitor
+SKU008-DEA,Tires and Wheels 2,Tires and Wheels,Dealer,0.9277,Low,Normal,0.3425,Margin leakage
+SKU008-MAR,Tires and Wheels 2,Tires and Wheels,Marketplace,1.0774,High,Normal,0.42,Monitor
+SKU009-RET,Tires and Wheels 3,Tires and Wheels,Retail DTC,1.0516,High,Normal,0.18,Monitor
+SKU009-DEA,Tires and Wheels 3,Tires and Wheels,Dealer,0.9905,Balanced,Normal,0.3143,Monitor
+SKU009-MAR,Tires and Wheels 3,Tires and Wheels,Marketplace,1.1236,High,Normal,0.42,Monitor
+SKU010-RET,Suspension 1,Suspension,Retail DTC,0.9595,Low,Normal,0.1982,Monitor
+SKU010-DEA,Suspension 1,Suspension,Dealer,0.9438,Low,Normal,0.3353,Margin leakage
+SKU010-MAR,Suspension 1,Suspension,Marketplace,1.0131,Balanced,Normal,0.42,Monitor
+SKU011-RET,Suspension 2,Suspension,Retail DTC,0.9795,Balanced,Normal,0.1892,Monitor
+SKU011-DEA,Suspension 2,Suspension,Dealer,0.8925,Low,Normal,0.3584,Margin leakage
+SKU011-MAR,Suspension 2,Suspension,Marketplace,1.1052,High,Normal,0.42,Monitor
+SKU012-RET,Suspension 3,Suspension,Retail DTC,1.0978,High,Normal,0.18,Monitor
+SKU012-DEA,Suspension 3,Suspension,Dealer,0.9676,Balanced,Normal,0.3246,Monitor
+SKU012-MAR,Suspension 3,Suspension,Marketplace,0.9657,Balanced,Normal,0.4354,Monitor
+SKU013-RET,Protection 1,Protection,Retail DTC,1.0035,Balanced,Normal,0.18,Monitor
+SKU013-DEA,Protection 1,Protection,Dealer,0.9284,Low,Normal,0.3422,Margin leakage
+SKU013-MAR,Protection 1,Protection,Marketplace,1.1371,High,Normal,0.42,Monitor
+SKU014-RET,Protection 2,Protection,Retail DTC,0.978,Balanced,Normal,0.1899,Monitor
+SKU014-DEA,Protection 2,Protection,Dealer,0.9685,Balanced,Normal,0.3242,Monitor
+SKU014-MAR,Protection 2,Protection,Marketplace,1.0996,High,Normal,0.42,Monitor
+SKU015-RET,Protection 3,Protection,Retail DTC,0.9238,Low,Normal,0.2143,Monitor
+SKU015-DEA,Protection 3,Protection,Dealer,1.008,Balanced,Normal,0.31,Monitor
+SKU015-MAR,Protection 3,Protection,Marketplace,0.9306,Low,Normal,0.4512,Channel conflict
+SKU016-RET,Windshields 1,Windshields,Retail DTC,0.9638,Balanced,Normal,0.1963,Monitor
+SKU016-DEA,Windshields 1,Windshields,Dealer,0.8967,Low,Normal,0.3565,Monitor
+SKU016-MAR,Windshields 1,Windshields,Marketplace,1.1243,High,Normal,0.42,Monitor
+SKU017-RET,Windshields 2,Windshields,Retail DTC,0.9866,Balanced,Normal,0.186,Monitor
+SKU017-DEA,Windshields 2,Windshields,Dealer,1.0637,High,Normal,0.31,Monitor
+SKU017-MAR,Windshields 2,Windshields,Marketplace,0.988,Balanced,High,0.4254,Monitor
+SKU018-RET,Windshields 3,Windshields,Retail DTC,0.9067,Low,Normal,0.222,Monitor
+SKU018-DEA,Windshields 3,Windshields,Dealer,1.017,Balanced,Normal,0.31,Monitor
+SKU018-MAR,Windshields 3,Windshields,Marketplace,1.1336,High,Normal,0.42,Monitor
+SKU019-RET,Winches 1,Winches,Retail DTC,0.9483,Low,Normal,0.2033,Margin leakage
+SKU019-DEA,Winches 1,Winches,Dealer,0.8952,Low,Normal,0.3572,Margin leakage
+SKU019-MAR,Winches 1,Winches,Marketplace,1.1073,High,Normal,0.42,Monitor
+SKU020-RET,Winches 2,Winches,Retail DTC,0.9147,Low,Normal,0.2184,Margin leakage
+SKU020-DEA,Winches 2,Winches,Dealer,0.9551,Low,Normal,0.3302,Margin leakage
+SKU020-MAR,Winches 2,Winches,Marketplace,1.0518,High,Normal,0.42,Monitor
+SKU021-RET,Winches 3,Winches,Retail DTC,0.9106,Low,Normal,0.2202,Margin leakage
+SKU021-DEA,Winches 3,Winches,Dealer,1.0514,High,Normal,0.31,Monitor
+SKU021-MAR,Winches 3,Winches,Marketplace,0.9749,Balanced,Normal,0.4313,Monitor
+SKU022-RET,Drivetrain 1,Drivetrain,Retail DTC,0.9049,Low,Normal,0.2228,Monitor
+SKU022-DEA,Drivetrain 1,Drivetrain,Dealer,1.0365,Balanced,Normal,0.31,Monitor
+SKU022-MAR,Drivetrain 1,Drivetrain,Marketplace,0.9942,Balanced,Normal,0.4226,Monitor
+SKU023-RET,Drivetrain 2,Drivetrain,Retail DTC,0.9732,Balanced,Normal,0.1921,Monitor
+SKU023-DEA,Drivetrain 2,Drivetrain,Dealer,1.0298,Balanced,Normal,0.31,Monitor
+SKU023-MAR,Drivetrain 2,Drivetrain,Marketplace,0.9395,Low,Normal,0.4472,Channel conflict
+SKU024-RET,Drivetrain 3,Drivetrain,Retail DTC,0.9615,Balanced,Normal,0.1973,Monitor
+SKU024-DEA,Drivetrain 3,Drivetrain,Dealer,0.8939,Low,Normal,0.3577,Margin leakage
+SKU024-MAR,Drivetrain 3,Drivetrain,Marketplace,1.0413,Balanced,Normal,0.42,Monitor

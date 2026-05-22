@@ -1,0 +1,73 @@
+action_id,entity_id,product_name,channel,category,approved_action,pricefx_rule,current_price,proposed_price,map_floor,margin_after_change,data_inputs_ready,qa_flags,status,next_step
+PX-071,SKU024-DEA,Drivetrain 3,Dealer,Drivetrain,Raise floor price with MAP guardrail,List price override,599.33,620.31,544.45,0.3444,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-008,SKU003-DEA,Portal Gear Lifts 3,Dealer,Portal Gear Lifts,Raise floor price with MAP guardrail,List price override,3049.35,3156.08,2853.12,0.3348,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-038,SKU013-DEA,Protection 1,Dealer,Protection,Raise floor price with MAP guardrail,List price override,440.03,455.43,415.57,0.3905,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-029,SKU010-DEA,Suspension 1,Dealer,Suspension,Raise floor price with MAP guardrail,List price override,774.64,801.75,713.85,0.3439,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-032,SKU011-DEA,Suspension 2,Dealer,Suspension,Raise floor price with MAP guardrail,List price override,692.21,716.44,642.84,0.3644,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-020,SKU007-DEA,Tires and Wheels 1,Dealer,Tires and Wheels,Raise floor price with MAP guardrail,List price override,892.97,924.22,825.81,0.3053,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-059,SKU020-DEA,Winches 2,Dealer,Winches,Raise floor price with MAP guardrail,List price override,401.25,415.29,354.53,0.3198,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-055,SKU019-RET,Winches 1,Retail DTC,Winches,Raise floor price with MAP guardrail,List price override,399.13,413.1,401.56,0.3471,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-058,SKU020-RET,Winches 2,Retail DTC,Winches,Raise floor price with MAP guardrail,List price override,368.89,381.8,354.53,0.3824,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-061,SKU021-RET,Winches 3,Retail DTC,Winches,Raise floor price with MAP guardrail,List price override,373.42,386.49,345.37,0.4078,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-011,SKU004-DEA,Axles 1,Dealer,Axles,Keep in weekly readout,Monitor rule,242.75,242.75,218.61,0.3545,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-014,SKU005-DEA,Axles 2,Dealer,Axles,Keep in weekly readout,Monitor rule,228.93,228.93,217.5,0.3434,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-017,SKU006-DEA,Axles 3,Dealer,Axles,Keep in weekly readout,Monitor rule,245.81,245.81,216.58,0.3672,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-012,SKU004-MAR,Axles 1,Marketplace,Axles,Keep in weekly readout,Monitor rule,257.54,257.54,218.61,0.4173,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-015,SKU005-MAR,Axles 2,Marketplace,Axles,Keep in weekly readout,Monitor rule,234.39,234.39,217.5,0.3908,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-018,SKU006-MAR,Axles 3,Marketplace,Axles,Align dealer and marketplace rule logic,Monitor rule,252.39,252.39,216.58,0.4177,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-010,SKU004-RET,Axles 1,Retail DTC,Axles,Keep in weekly readout,Monitor rule,221.6,221.6,218.61,0.4293,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-013,SKU005-RET,Axles 2,Retail DTC,Axles,Keep in weekly readout,Monitor rule,220.8,220.8,217.5,0.4443,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-016,SKU006-RET,Axles 3,Retail DTC,Axles,Keep in weekly readout,Monitor rule,221.86,221.86,216.58,0.4418,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-065,SKU022-DEA,Drivetrain 1,Dealer,Drivetrain,Keep in weekly readout,Monitor rule,497.05,497.05,467.72,0.3577,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-068,SKU023-DEA,Drivetrain 2,Dealer,Drivetrain,Keep in weekly readout,Monitor rule,492.49,492.49,443.89,0.3347,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-066,SKU022-MAR,Drivetrain 1,Marketplace,Drivetrain,Keep in weekly readout,Monitor rule,528.53,528.53,467.72,0.4216,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-069,SKU023-MAR,Drivetrain 2,Marketplace,Drivetrain,Align dealer and marketplace rule logic,Monitor rule,523.69,523.69,443.89,0.3977,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-072,SKU024-MAR,Drivetrain 3,Marketplace,Drivetrain,Keep in weekly readout,Monitor rule,639.58,639.58,544.45,0.3948,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-067,SKU023-RET,Drivetrain 2,Retail DTC,Drivetrain,Keep in weekly readout,Monitor rule,471.82,471.82,443.89,0.4283,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-070,SKU024-RET,Drivetrain 3,Retail DTC,Drivetrain,Keep in weekly readout,Monitor rule,581.87,581.87,544.45,0.4301,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-003,SKU001-MAR,Portal Gear Lifts 1,Marketplace,Portal Gear Lifts,Keep in weekly readout,Monitor rule,2858.72,2858.72,2469.71,0.3934,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-006,SKU002-MAR,Portal Gear Lifts 2,Marketplace,Portal Gear Lifts,Keep in weekly readout,Monitor rule,3072.6,3072.6,2622.12,0.3814,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-009,SKU003-MAR,Portal Gear Lifts 3,Marketplace,Portal Gear Lifts,Keep in weekly readout,Monitor rule,3263.66,3263.66,2853.12,0.3858,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-001,SKU001-RET,Portal Gear Lifts 1,Retail DTC,Portal Gear Lifts,Keep in weekly readout,Monitor rule,2497.13,2497.13,2469.71,0.4045,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-004,SKU002-RET,Portal Gear Lifts 2,Retail DTC,Portal Gear Lifts,Keep in weekly readout,Monitor rule,2739.26,2739.26,2622.12,0.4,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-007,SKU003-RET,Portal Gear Lifts 3,Retail DTC,Portal Gear Lifts,Keep in weekly readout,Monitor rule,2927.73,2927.73,2853.12,0.4097,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-041,SKU014-DEA,Protection 2,Dealer,Protection,Keep in weekly readout,Monitor rule,400.14,400.14,366.24,0.3972,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-044,SKU015-DEA,Protection 3,Dealer,Protection,Keep in weekly readout,Monitor rule,352.36,352.36,326.19,0.3912,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-039,SKU013-MAR,Protection 1,Marketplace,Protection,Keep in weekly readout,Monitor rule,488.95,488.95,415.57,0.4593,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-042,SKU014-MAR,Protection 2,Marketplace,Protection,Keep in weekly readout,Monitor rule,436.45,436.45,366.24,0.4717,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-045,SKU015-MAR,Protection 3,Marketplace,Protection,Align dealer and marketplace rule logic,Monitor rule,381.23,381.23,326.19,0.4628,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-037,SKU013-RET,Protection 1,Retail DTC,Protection,Keep in weekly readout,Monitor rule,424.1,424.1,415.57,0.4928,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-040,SKU014-RET,Protection 2,Retail DTC,Protection,Keep in weekly readout,Monitor rule,367.98,367.98,366.24,0.4962,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-043,SKU015-RET,Protection 3,Retail DTC,Protection,Keep in weekly readout,Monitor rule,328.74,328.74,326.19,0.4948,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-035,SKU012-DEA,Suspension 3,Dealer,Suspension,Keep in weekly readout,Monitor rule,694.06,694.06,645.12,0.3279,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-030,SKU010-MAR,Suspension 1,Marketplace,Suspension,Keep in weekly readout,Monitor rule,833.82,833.82,713.85,0.3979,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-033,SKU011-MAR,Suspension 2,Marketplace,Suspension,Keep in weekly readout,Monitor rule,722.66,722.66,642.84,0.4074,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-036,SKU012-MAR,Suspension 3,Marketplace,Suspension,Keep in weekly readout,Monitor rule,741.95,741.95,645.12,0.3928,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-028,SKU010-RET,Suspension 1,Retail DTC,Suspension,Keep in weekly readout,Monitor rule,734.78,734.78,713.85,0.4159,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-034,SKU012-RET,Suspension 3,Retail DTC,Suspension,Keep in weekly readout,Monitor rule,679.65,679.65,645.12,0.4312,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-021,SKU007-MAR,Tires and Wheels 1,Marketplace,Tires and Wheels,Keep in weekly readout,Monitor rule,972.9,972.9,825.81,0.3624,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-024,SKU008-MAR,Tires and Wheels 2,Marketplace,Tires and Wheels,Keep in weekly readout,Monitor rule,928.48,928.48,826.94,0.3262,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-027,SKU009-MAR,Tires and Wheels 3,Marketplace,Tires and Wheels,Keep in weekly readout,Monitor rule,990.95,990.95,848.55,0.3503,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-019,SKU007-RET,Tires and Wheels 1,Retail DTC,Tires and Wheels,Keep in weekly readout,Monitor rule,855.78,855.78,825.81,0.3655,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-025,SKU009-RET,Tires and Wheels 3,Retail DTC,Tires and Wheels,Keep in weekly readout,Monitor rule,881.39,881.39,848.55,0.356,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-057,SKU019-MAR,Winches 1,Marketplace,Winches,Keep in weekly readout,Monitor rule,480.47,480.47,401.56,0.3597,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-060,SKU020-MAR,Winches 2,Marketplace,Winches,Keep in weekly readout,Monitor rule,409.29,409.29,354.53,0.3476,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-063,SKU021-MAR,Winches 3,Marketplace,Winches,Keep in weekly readout,Monitor rule,407.79,407.79,345.37,0.3598,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-047,SKU016-DEA,Windshields 1,Dealer,Windshields,Keep in weekly readout,Monitor rule,320.15,320.15,311.42,0.3962,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-050,SKU017-DEA,Windshields 2,Dealer,Windshields,Keep in weekly readout,Monitor rule,371.83,371.83,360.5,0.3933,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-053,SKU018-DEA,Windshields 3,Dealer,Windshields,Keep in weekly readout,Monitor rule,307.41,307.41,283.05,0.3973,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-048,SKU016-MAR,Windshields 1,Marketplace,Windshields,Keep in weekly readout,Monitor rule,358.12,358.12,311.42,0.4794,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-051,SKU017-MAR,Windshields 2,Marketplace,Windshields,Keep in weekly readout,Monitor rule,391.06,391.06,360.5,0.4547,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-054,SKU018-MAR,Windshields 3,Marketplace,Windshields,Keep in weekly readout,Monitor rule,334.37,334.37,283.05,0.4708,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-049,SKU017-RET,Windshields 2,Retail DTC,Windshields,Keep in weekly readout,Monitor rule,366.84,366.84,360.5,0.5251,Yes,Clean,Ready for approval,Load approved rule and QA channel output
+PX-002,SKU001-DEA,Portal Gear Lifts 1,Dealer,Portal Gear Lifts,Raise floor price with MAP guardrail,List price override,2587.92,2678.5,2469.71,0.3291,Yes,Low confidence,Needs analyst review,Resolve guardrail before system update
+PX-023,SKU008-DEA,Tires and Wheels 2,Dealer,Tires and Wheels,Raise floor price with MAP guardrail,List price override,912.5,944.44,826.94,0.3019,Yes,Clean,Needs analyst review,Resolve guardrail before system update
+PX-056,SKU019-DEA,Winches 1,Dealer,Winches,Raise floor price with MAP guardrail,List price override,435.9,451.16,401.56,0.2976,Yes,Low confidence,Needs analyst review,Resolve guardrail before system update
+PX-064,SKU022-RET,Drivetrain 1,Retail DTC,Drivetrain,Keep in weekly readout,Monitor rule,463.43,463.43,467.72,0.4458,Yes,Below MAP,Needs analyst review,Resolve guardrail before system update
+PX-005,SKU002-DEA,Portal Gear Lifts 2,Dealer,Portal Gear Lifts,Keep in weekly readout,Monitor rule,2790.88,2790.88,2622.12,0.3042,Yes,Low confidence,Needs analyst review,Resolve guardrail before system update
+PX-031,SKU011-RET,Suspension 2,Retail DTC,Suspension,Keep in weekly readout,Monitor rule,623.65,623.65,642.84,0.4169,Yes,Below MAP,Needs analyst review,Resolve guardrail before system update
+PX-026,SKU009-DEA,Tires and Wheels 3,Dealer,Tires and Wheels,Keep in weekly readout,Monitor rule,914.45,914.45,848.55,0.2807,Yes,Clean,Needs analyst review,Resolve guardrail before system update
+PX-022,SKU008-RET,Tires and Wheels 2,Retail DTC,Tires and Wheels,Keep in weekly readout,Monitor rule,820.26,820.26,826.94,0.3183,Yes,Below MAP,Needs analyst review,Resolve guardrail before system update
+PX-062,SKU021-DEA,Winches 3,Dealer,Winches,Keep in weekly readout,Monitor rule,372.85,372.85,345.37,0.2857,Yes,Clean,Needs analyst review,Resolve guardrail before system update
+PX-046,SKU016-RET,Windshields 1,Retail DTC,Windshields,Keep in weekly readout,Monitor rule,311.3,311.3,311.42,0.5222,Yes,Below MAP,Needs analyst review,Resolve guardrail before system update
+PX-052,SKU018-RET,Windshields 3,Retail DTC,Windshields,Keep in weekly readout,Monitor rule,279.23,279.23,283.05,0.4901,Yes,Below MAP,Needs analyst review,Resolve guardrail before system update

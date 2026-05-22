@@ -1,0 +1,73 @@
+entity_id,product_id,product_name,category,vehicle_family,lifecycle,channel,list_price,cost,map_floor,competitor_price,base_weekly_units,elasticity_seed,repair_mix,owner
+SKU001-RET,SKU001,Portal Gear Lifts 1,Portal Gear Lifts,ATV,Core,Retail DTC,2497.13,1487.12,2469.71,2579.82,21.6,-1.19,0.35,Commercial Analytics
+SKU001-DEA,SKU001,Portal Gear Lifts 1,Portal Gear Lifts,ATV,Core,Dealer,2587.92,1487.12,2469.71,2930.29,20.9,-0.99,0.35,Channel Sales
+SKU001-MAR,SKU001,Portal Gear Lifts 1,Portal Gear Lifts,ATV,Core,Marketplace,2858.72,1487.12,2469.71,2630.91,17.5,-1.29,0.35,Commercial Analytics
+SKU002-RET,SKU002,Portal Gear Lifts 2,Portal Gear Lifts,ATV,Core,Retail DTC,2739.26,1643.45,2622.12,2623.45,22.0,-1.27,0.35,Commercial Analytics
+SKU002-DEA,SKU002,Portal Gear Lifts 2,Portal Gear Lifts,ATV,Core,Dealer,2790.88,1643.45,2622.12,2670.71,18.9,-1.24,0.35,Commercial Analytics
+SKU002-MAR,SKU002,Portal Gear Lifts 2,Portal Gear Lifts,ATV,Core,Marketplace,3072.6,1643.45,2622.12,3190.62,22.1,-1.06,0.35,Commercial Analytics
+SKU003-RET,SKU003,Portal Gear Lifts 3,Portal Gear Lifts,ATV,Mature,Retail DTC,2927.73,1728.26,2853.12,3138.01,22.8,-1.1,0.35,Commercial Analytics
+SKU003-DEA,SKU003,Portal Gear Lifts 3,Portal Gear Lifts,ATV,Mature,Dealer,3049.35,1728.26,2853.12,3184.78,23.0,-1.15,0.35,Pricing Ops
+SKU003-MAR,SKU003,Portal Gear Lifts 3,Portal Gear Lifts,ATV,Mature,Marketplace,3263.66,1728.26,2853.12,3293.91,18.7,-1.29,0.35,Pricing Ops
+SKU004-RET,SKU004,Axles 1,Axles,Sport UTV,Launch,Retail DTC,221.6,126.47,218.61,229.25,135.0,-0.88,0.72,Channel Sales
+SKU004-DEA,SKU004,Axles 1,Axles,Sport UTV,Launch,Dealer,242.75,126.47,218.61,226.87,146.6,-0.82,0.72,Ecommerce
+SKU004-MAR,SKU004,Axles 1,Axles,Sport UTV,Launch,Marketplace,257.54,126.47,218.61,254.73,159.4,-0.83,0.72,Pricing Ops
+SKU005-RET,SKU005,Axles 2,Axles,Utility UTV,Core,Retail DTC,220.8,122.69,217.5,206.57,111.5,-0.88,0.72,Channel Sales
+SKU005-DEA,SKU005,Axles 2,Axles,Utility UTV,Core,Dealer,228.93,122.69,217.5,218.62,147.2,-0.8,0.72,Channel Sales
+SKU005-MAR,SKU005,Axles 2,Axles,Utility UTV,Core,Marketplace,234.39,122.69,217.5,209.29,137.4,-0.81,0.72,Ecommerce
+SKU006-RET,SKU006,Axles 3,Axles,Sport UTV,Core,Retail DTC,221.86,123.84,216.58,226.01,146.0,-0.72,0.72,Pricing Ops
+SKU006-DEA,SKU006,Axles 3,Axles,Sport UTV,Core,Dealer,245.81,123.84,216.58,244.93,123.0,-0.9,0.72,Channel Sales
+SKU006-MAR,SKU006,Axles 3,Axles,Sport UTV,Core,Marketplace,252.39,123.84,216.58,265.83,140.1,-0.87,0.72,Commercial Analytics
+SKU007-RET,SKU007,Tires and Wheels 1,Tires and Wheels,Sport UTV,Core,Retail DTC,855.78,542.96,825.81,830.59,50.0,-1.33,0.43,Pricing Ops
+SKU007-DEA,SKU007,Tires and Wheels 1,Tires and Wheels,Sport UTV,Core,Dealer,892.97,542.96,825.81,936.44,45.9,-1.32,0.43,Commercial Analytics
+SKU007-MAR,SKU007,Tires and Wheels 1,Tires and Wheels,Sport UTV,Core,Marketplace,972.9,542.96,825.81,953.33,33.2,-1.44,0.43,Ecommerce
+SKU008-RET,SKU008,Tires and Wheels 2,Tires and Wheels,ATV,Core,Retail DTC,820.26,559.18,826.94,762.55,41.7,-1.32,0.43,Channel Sales
+SKU008-DEA,SKU008,Tires and Wheels 2,Tires and Wheels,ATV,Core,Dealer,912.5,559.18,826.94,983.57,32.3,-1.36,0.43,Channel Sales
+SKU008-MAR,SKU008,Tires and Wheels 2,Tires and Wheels,ATV,Core,Marketplace,928.48,559.18,826.94,861.79,33.3,-1.44,0.43,Ecommerce
+SKU009-RET,SKU009,Tires and Wheels 3,Tires and Wheels,Side by Side,Mature,Retail DTC,881.39,567.58,848.55,838.18,45.4,-1.51,0.43,Commercial Analytics
+SKU009-DEA,SKU009,Tires and Wheels 3,Tires and Wheels,Side by Side,Mature,Dealer,914.45,567.58,848.55,923.23,43.4,-1.28,0.43,Commercial Analytics
+SKU009-MAR,SKU009,Tires and Wheels 3,Tires and Wheels,Side by Side,Mature,Marketplace,990.95,567.58,848.55,881.91,41.0,-1.17,0.43,Commercial Analytics
+SKU010-RET,SKU010,Suspension 1,Suspension,Utility UTV,Core,Retail DTC,734.78,429.2,713.85,765.83,62.0,-0.97,0.48,Ecommerce
+SKU010-DEA,SKU010,Suspension 1,Suspension,Utility UTV,Core,Dealer,774.64,429.2,713.85,820.77,52.9,-0.89,0.48,Ecommerce
+SKU010-MAR,SKU010,Suspension 1,Suspension,Utility UTV,Core,Marketplace,833.82,429.2,713.85,823.0,47.9,-0.97,0.48,Pricing Ops
+SKU011-RET,SKU011,Suspension 2,Suspension,Golf Cart,Core,Retail DTC,623.65,363.65,642.84,636.72,64.8,-1.07,0.48,Ecommerce
+SKU011-DEA,SKU011,Suspension 2,Suspension,Golf Cart,Core,Dealer,692.21,363.65,642.84,775.61,56.0,-1.06,0.48,Ecommerce
+SKU011-MAR,SKU011,Suspension 2,Suspension,Golf Cart,Core,Marketplace,722.66,363.65,642.84,653.9,62.0,-0.94,0.48,Pricing Ops
+SKU012-RET,SKU012,Suspension 3,Suspension,Side by Side,Core,Retail DTC,679.65,386.56,645.12,619.09,43.7,-0.91,0.48,Ecommerce
+SKU012-DEA,SKU012,Suspension 3,Suspension,Side by Side,Core,Dealer,694.06,386.56,645.12,717.33,50.0,-0.92,0.48,Ecommerce
+SKU012-MAR,SKU012,Suspension 3,Suspension,Side by Side,Core,Marketplace,741.95,386.56,645.12,768.31,64.0,-0.91,0.48,Pricing Ops
+SKU013-RET,SKU013,Protection 1,Protection,Sport UTV,Core,Retail DTC,424.1,215.1,415.57,422.63,90.9,-0.91,0.32,Commercial Analytics
+SKU013-DEA,SKU013,Protection 1,Protection,Sport UTV,Core,Dealer,440.03,215.1,415.57,473.99,80.9,-0.85,0.32,Ecommerce
+SKU013-MAR,SKU013,Protection 1,Protection,Sport UTV,Core,Marketplace,488.95,215.1,415.57,430.0,71.2,-1.08,0.32,Pricing Ops
+SKU014-RET,SKU014,Protection 2,Protection,ATV,Core,Retail DTC,367.98,185.37,366.24,376.24,67.1,-0.87,0.32,Pricing Ops
+SKU014-DEA,SKU014,Protection 2,Protection,ATV,Core,Dealer,400.14,185.37,366.24,413.14,71.4,-0.89,0.32,Channel Sales
+SKU014-MAR,SKU014,Protection 2,Protection,ATV,Core,Marketplace,436.45,185.37,366.24,396.91,78.7,-0.89,0.32,Pricing Ops
+SKU015-RET,SKU015,Protection 3,Protection,Sport UTV,Launch,Retail DTC,328.74,166.08,326.19,355.84,60.9,-0.93,0.32,Pricing Ops
+SKU015-DEA,SKU015,Protection 3,Protection,Sport UTV,Launch,Dealer,352.36,166.08,326.19,349.57,68.2,-0.83,0.32,Pricing Ops
+SKU015-MAR,SKU015,Protection 3,Protection,Sport UTV,Launch,Marketplace,381.23,166.08,326.19,409.66,68.4,-1.01,0.32,Ecommerce
+SKU016-RET,SKU016,Windshields 1,Windshields,ATV,Mature,Retail DTC,311.3,148.73,311.42,323.0,113.0,-0.85,0.37,Ecommerce
+SKU016-DEA,SKU016,Windshields 1,Windshields,ATV,Mature,Dealer,320.15,148.73,311.42,357.03,142.7,-0.97,0.37,Ecommerce
+SKU016-MAR,SKU016,Windshields 1,Windshields,ATV,Mature,Marketplace,358.12,148.73,311.42,318.52,113.1,-0.97,0.37,Channel Sales
+SKU017-RET,SKU017,Windshields 2,Windshields,Side by Side,Core,Retail DTC,366.84,174.2,360.5,371.83,128.2,-0.79,0.37,Pricing Ops
+SKU017-DEA,SKU017,Windshields 2,Windshields,Side by Side,Core,Dealer,371.83,174.2,360.5,349.55,141.6,-0.92,0.37,Channel Sales
+SKU017-MAR,SKU017,Windshields 2,Windshields,Side by Side,Core,Marketplace,391.06,174.2,360.5,395.82,104.9,-0.91,0.37,Commercial Analytics
+SKU018-RET,SKU018,Windshields 3,Windshields,ATV,Mature,Retail DTC,279.23,142.38,283.05,307.95,123.7,-0.95,0.37,Channel Sales
+SKU018-DEA,SKU018,Windshields 3,Windshields,ATV,Mature,Dealer,307.41,142.38,283.05,302.26,137.1,-0.84,0.37,Ecommerce
+SKU018-MAR,SKU018,Windshields 3,Windshields,ATV,Mature,Marketplace,334.37,142.38,283.05,294.96,128.0,-0.87,0.37,Channel Sales
+SKU019-RET,SKU019,Winches 1,Winches,Side by Side,Core,Retail DTC,399.13,269.71,401.56,420.89,75.4,-1.24,0.41,Channel Sales
+SKU019-DEA,SKU019,Winches 1,Winches,Side by Side,Core,Dealer,435.9,269.71,401.56,486.93,47.1,-1.2,0.41,Commercial Analytics
+SKU019-MAR,SKU019,Winches 1,Winches,Side by Side,Core,Marketplace,480.47,269.71,401.56,433.91,59.6,-1.11,0.41,Commercial Analytics
+SKU020-RET,SKU020,Winches 2,Winches,Golf Cart,Core,Retail DTC,368.89,235.81,354.53,403.31,51.7,-1.17,0.41,Commercial Analytics
+SKU020-DEA,SKU020,Winches 2,Winches,Golf Cart,Core,Dealer,401.25,235.81,354.53,420.13,69.9,-1.22,0.41,Commercial Analytics
+SKU020-MAR,SKU020,Winches 2,Winches,Golf Cart,Core,Marketplace,409.29,235.81,354.53,389.13,51.8,-1.31,0.41,Commercial Analytics
+SKU021-RET,SKU021,Winches 3,Winches,Side by Side,Core,Retail DTC,373.42,228.88,345.37,410.09,73.5,-1.33,0.41,Channel Sales
+SKU021-DEA,SKU021,Winches 3,Winches,Side by Side,Core,Dealer,372.85,228.88,345.37,354.61,54.6,-1.24,0.41,Ecommerce
+SKU021-MAR,SKU021,Winches 3,Winches,Side by Side,Core,Marketplace,407.79,228.88,345.37,418.29,47.9,-1.32,0.41,Ecommerce
+SKU022-RET,SKU022,Drivetrain 1,Drivetrain,Utility UTV,Core,Retail DTC,463.43,256.81,467.72,512.11,89.5,-0.86,0.68,Pricing Ops
+SKU022-DEA,SKU022,Drivetrain 1,Drivetrain,Utility UTV,Core,Dealer,497.05,256.81,467.72,479.55,83.0,-0.82,0.68,Pricing Ops
+SKU022-MAR,SKU022,Drivetrain 1,Drivetrain,Utility UTV,Core,Marketplace,528.53,256.81,467.72,531.61,101.4,-0.78,0.68,Ecommerce
+SKU023-RET,SKU023,Drivetrain 2,Drivetrain,Sport UTV,Core,Retail DTC,471.82,269.73,443.89,484.82,67.4,-0.67,0.68,Commercial Analytics
+SKU023-DEA,SKU023,Drivetrain 2,Drivetrain,Sport UTV,Core,Dealer,492.49,269.73,443.89,478.25,105.5,-0.79,0.68,Ecommerce
+SKU023-MAR,SKU023,Drivetrain 2,Drivetrain,Sport UTV,Core,Marketplace,523.69,269.73,443.89,557.4,89.7,-0.68,0.68,Pricing Ops
+SKU024-RET,SKU024,Drivetrain 3,Drivetrain,ATV,Core,Retail DTC,581.87,331.62,544.45,605.19,84.4,-0.85,0.68,Channel Sales
+SKU024-DEA,SKU024,Drivetrain 3,Drivetrain,ATV,Core,Dealer,599.33,331.62,544.45,670.45,72.4,-0.76,0.68,Ecommerce
+SKU024-MAR,SKU024,Drivetrain 3,Drivetrain,ATV,Core,Marketplace,639.58,331.62,544.45,614.23,77.5,-0.86,0.68,Ecommerce

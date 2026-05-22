@@ -1,6 +1,8 @@
 {
   "scripts": {
-    "start": "python3 -m http.server 4173",
-    "analyze": "python3 scripts/score_operating_data.py"
+    "start": "python3 -m http.server 4183",
+    "analyze": "python3 scripts/score_operating_data.py",
+    "screenshots": "node scripts/capture_screenshots.mjs",
+    "verify": "node scripts/verify_layout.mjs"
   }
 }

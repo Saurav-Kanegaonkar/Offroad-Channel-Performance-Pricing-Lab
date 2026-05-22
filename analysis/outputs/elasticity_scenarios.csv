@@ -1,0 +1,73 @@
+entity_id,product_name,category,channel,current_price,proposed_price,price_change,elasticity_estimate,projected_unit_change,projected_revenue_delta,projected_margin_delta,confidence_score,guardrail_status,recommended_test
+SKU019-RET,Winches 1,Winches,Retail DTC,399.13,413.1,0.035,-1.24,-0.0434,-2751.48,5383.78,0.7193,Ready,Raise floor price with MAP guardrail
+SKU021-RET,Winches 3,Winches,Retail DTC,373.42,386.49,0.035,-1.33,-0.0465,-3646.75,4248.13,0.7609,Ready,Raise floor price with MAP guardrail
+SKU003-DEA,Portal Gear Lifts 3,Portal Gear Lifts,Dealer,3049.35,3156.08,0.035,-1.15,-0.0402,-2294.45,4118.92,0.5672,Ready,Raise floor price with MAP guardrail
+SKU001-DEA,Portal Gear Lifts 1,Portal Gear Lifts,Dealer,2587.92,2678.5,0.035,-0.99,-0.0346,-229.97,3757.34,0.5332,Ready,Raise floor price with MAP guardrail
+SKU024-DEA,Drivetrain 3,Drivetrain,Dealer,599.33,620.31,0.035,-0.76,-0.0266,1701.03,3739.25,0.6265,Ready,Raise floor price with MAP guardrail
+SKU020-RET,Winches 2,Winches,Retail DTC,368.89,381.8,0.035,-1.17,-0.0409,-1329.12,3383.21,0.7225,Ready,Raise floor price with MAP guardrail
+SKU010-DEA,Suspension 1,Suspension,Dealer,774.64,801.75,0.035,-0.89,-0.0311,562.24,3018.05,0.6184,Ready,Raise floor price with MAP guardrail
+SKU011-DEA,Suspension 2,Suspension,Dealer,692.21,716.44,0.035,-1.06,-0.0371,-724.56,2538.79,0.5871,Ready,Raise floor price with MAP guardrail
+SKU007-DEA,Tires and Wheels 1,Tires and Wheels,Dealer,892.97,924.22,0.035,-1.32,-0.0462,-2758.29,2432.48,0.5967,Ready,Raise floor price with MAP guardrail
+SKU013-DEA,Protection 1,Protection,Dealer,440.03,455.43,0.035,-0.85,-0.0297,703.75,2320.24,0.5969,Ready,Raise floor price with MAP guardrail
+SKU008-DEA,Tires and Wheels 2,Tires and Wheels,Dealer,912.5,944.44,0.035,-1.36,-0.0476,-2213.01,1710.78,0.5891,Needs review,Raise floor price with MAP guardrail
+SKU020-DEA,Winches 2,Winches,Dealer,401.25,415.29,0.035,-1.22,-0.0427,-1306.01,1671.25,0.6435,Ready,Raise floor price with MAP guardrail
+SKU019-DEA,Winches 1,Winches,Dealer,435.9,451.16,0.035,-1.2,-0.042,-915.63,1401.31,0.548,Needs review,Raise floor price with MAP guardrail
+SKU001-RET,Portal Gear Lifts 1,Portal Gear Lifts,Retail DTC,2497.13,2497.13,0.0,-1.19,-0.0,0.0,0.0,0.6022,Ready,Keep in weekly readout
+SKU001-MAR,Portal Gear Lifts 1,Portal Gear Lifts,Marketplace,2858.72,2858.72,0.0,-1.29,-0.0,0.0,0.0,0.5869,Ready,Keep in weekly readout
+SKU002-RET,Portal Gear Lifts 2,Portal Gear Lifts,Retail DTC,2739.26,2739.26,0.0,-1.27,-0.0,0.0,0.0,0.6416,Ready,Keep in weekly readout
+SKU002-DEA,Portal Gear Lifts 2,Portal Gear Lifts,Dealer,2790.88,2790.88,0.0,-1.24,-0.0,0.0,0.0,0.5375,Ready,Keep in weekly readout
+SKU002-MAR,Portal Gear Lifts 2,Portal Gear Lifts,Marketplace,3072.6,3072.6,0.0,-1.06,-0.0,0.0,0.0,0.6241,Ready,Keep in weekly readout
+SKU003-RET,Portal Gear Lifts 3,Portal Gear Lifts,Retail DTC,2927.73,2927.73,0.0,-1.1,-0.0,0.0,0.0,0.6973,Ready,Keep in weekly readout
+SKU003-MAR,Portal Gear Lifts 3,Portal Gear Lifts,Marketplace,3263.66,3263.66,0.0,-1.29,-0.0,0.0,0.0,0.6467,Ready,Keep in weekly readout
+SKU004-RET,Axles 1,Axles,Retail DTC,221.6,221.6,0.0,-0.88,-0.0,0.0,0.0,0.8066,Ready,Keep in weekly readout
+SKU004-DEA,Axles 1,Axles,Dealer,242.75,242.75,0.0,-0.82,-0.0,0.0,0.0,0.6489,Ready,Keep in weekly readout
+SKU004-MAR,Axles 1,Axles,Marketplace,257.54,257.54,0.0,-0.83,-0.0,0.0,0.0,0.7923,Ready,Keep in weekly readout
+SKU005-RET,Axles 2,Axles,Retail DTC,220.8,220.8,0.0,-0.88,-0.0,0.0,0.0,0.7124,Ready,Keep in weekly readout
+SKU005-DEA,Axles 2,Axles,Dealer,228.93,228.93,0.0,-0.8,-0.0,0.0,0.0,0.6794,Ready,Keep in weekly readout
+SKU005-MAR,Axles 2,Axles,Marketplace,234.39,234.39,0.0,-0.81,-0.0,0.0,0.0,0.7487,Ready,Keep in weekly readout
+SKU006-RET,Axles 3,Axles,Retail DTC,221.86,221.86,0.0,-0.72,-0.0,0.0,0.0,0.7493,Ready,Keep in weekly readout
+SKU006-DEA,Axles 3,Axles,Dealer,245.81,245.81,0.0,-0.9,-0.0,0.0,0.0,0.7213,Ready,Keep in weekly readout
+SKU006-MAR,Axles 3,Axles,Marketplace,252.39,252.39,0.0,-0.87,-0.0,0.0,0.0,0.7198,Ready,Align dealer and marketplace rule logic
+SKU007-RET,Tires and Wheels 1,Tires and Wheels,Retail DTC,855.78,855.78,0.0,-1.33,-0.0,0.0,0.0,0.7279,Ready,Keep in weekly readout
+SKU007-MAR,Tires and Wheels 1,Tires and Wheels,Marketplace,972.9,972.9,0.0,-1.44,-0.0,0.0,0.0,0.6828,Ready,Keep in weekly readout
+SKU008-RET,Tires and Wheels 2,Tires and Wheels,Retail DTC,820.26,820.26,0.0,-1.32,-0.0,0.0,0.0,0.7857,Needs review,Keep in weekly readout
+SKU008-MAR,Tires and Wheels 2,Tires and Wheels,Marketplace,928.48,928.48,0.0,-1.44,-0.0,0.0,0.0,0.6363,Ready,Keep in weekly readout
+SKU009-RET,Tires and Wheels 3,Tires and Wheels,Retail DTC,881.39,881.39,0.0,-1.51,-0.0,0.0,0.0,0.7994,Ready,Keep in weekly readout
+SKU009-DEA,Tires and Wheels 3,Tires and Wheels,Dealer,914.45,914.45,0.0,-1.28,-0.0,0.0,0.0,0.6268,Needs review,Keep in weekly readout
+SKU009-MAR,Tires and Wheels 3,Tires and Wheels,Marketplace,990.95,990.95,0.0,-1.17,-0.0,0.0,0.0,0.66,Ready,Keep in weekly readout
+SKU010-RET,Suspension 1,Suspension,Retail DTC,734.78,734.78,0.0,-0.97,-0.0,0.0,0.0,0.7805,Ready,Keep in weekly readout
+SKU010-MAR,Suspension 1,Suspension,Marketplace,833.82,833.82,0.0,-0.97,-0.0,0.0,0.0,0.6656,Ready,Keep in weekly readout
+SKU011-RET,Suspension 2,Suspension,Retail DTC,623.65,623.65,0.0,-1.07,-0.0,0.0,0.0,0.7418,Needs review,Keep in weekly readout
+SKU011-MAR,Suspension 2,Suspension,Marketplace,722.66,722.66,0.0,-0.94,-0.0,0.0,0.0,0.7546,Ready,Keep in weekly readout
+SKU012-RET,Suspension 3,Suspension,Retail DTC,679.65,679.65,0.0,-0.91,-0.0,0.0,0.0,0.7809,Ready,Keep in weekly readout
+SKU012-DEA,Suspension 3,Suspension,Dealer,694.06,694.06,0.0,-0.92,-0.0,0.0,0.0,0.6023,Ready,Keep in weekly readout
+SKU012-MAR,Suspension 3,Suspension,Marketplace,741.95,741.95,0.0,-0.91,-0.0,0.0,0.0,0.7244,Ready,Keep in weekly readout
+SKU013-RET,Protection 1,Protection,Retail DTC,424.1,424.1,0.0,-0.91,-0.0,0.0,0.0,0.8186,Ready,Keep in weekly readout
+SKU013-MAR,Protection 1,Protection,Marketplace,488.95,488.95,0.0,-1.08,-0.0,0.0,0.0,0.7418,Ready,Keep in weekly readout
+SKU014-RET,Protection 2,Protection,Retail DTC,367.98,367.98,0.0,-0.87,-0.0,0.0,0.0,0.7479,Ready,Keep in weekly readout
+SKU014-DEA,Protection 2,Protection,Dealer,400.14,400.14,0.0,-0.89,-0.0,0.0,0.0,0.6626,Ready,Keep in weekly readout
+SKU014-MAR,Protection 2,Protection,Marketplace,436.45,436.45,0.0,-0.89,-0.0,0.0,0.0,0.7802,Ready,Keep in weekly readout
+SKU015-RET,Protection 3,Protection,Retail DTC,328.74,328.74,0.0,-0.93,-0.0,0.0,0.0,0.7262,Ready,Keep in weekly readout
+SKU015-DEA,Protection 3,Protection,Dealer,352.36,352.36,0.0,-0.83,-0.0,0.0,0.0,0.6401,Ready,Keep in weekly readout
+SKU015-MAR,Protection 3,Protection,Marketplace,381.23,381.23,0.0,-1.01,-0.0,0.0,0.0,0.7689,Ready,Align dealer and marketplace rule logic
+SKU016-RET,Windshields 1,Windshields,Retail DTC,311.3,311.3,0.0,-0.85,-0.0,0.0,0.0,0.7822,Needs review,Keep in weekly readout
+SKU016-DEA,Windshields 1,Windshields,Dealer,320.15,320.15,0.0,-0.97,-0.0,0.0,0.0,0.681,Ready,Keep in weekly readout
+SKU016-MAR,Windshields 1,Windshields,Marketplace,358.12,358.12,0.0,-0.97,-0.0,0.0,0.0,0.7236,Ready,Keep in weekly readout
+SKU017-RET,Windshields 2,Windshields,Retail DTC,366.84,366.84,0.0,-0.79,-0.0,0.0,0.0,0.7346,Ready,Keep in weekly readout
+SKU017-DEA,Windshields 2,Windshields,Dealer,371.83,371.83,0.0,-0.92,-0.0,0.0,0.0,0.7297,Ready,Keep in weekly readout
+SKU017-MAR,Windshields 2,Windshields,Marketplace,391.06,391.06,0.0,-0.91,-0.0,0.0,0.0,0.7519,Ready,Keep in weekly readout
+SKU018-RET,Windshields 3,Windshields,Retail DTC,279.23,279.23,0.0,-0.95,-0.0,0.0,0.0,0.7593,Needs review,Keep in weekly readout
+SKU018-DEA,Windshields 3,Windshields,Dealer,307.41,307.41,0.0,-0.84,-0.0,0.0,0.0,0.651,Ready,Keep in weekly readout
+SKU018-MAR,Windshields 3,Windshields,Marketplace,334.37,334.37,0.0,-0.87,-0.0,0.0,0.0,0.7432,Ready,Keep in weekly readout
+SKU019-MAR,Winches 1,Winches,Marketplace,480.47,480.47,0.0,-1.11,-0.0,0.0,0.0,0.7771,Ready,Keep in weekly readout
+SKU020-MAR,Winches 2,Winches,Marketplace,409.29,409.29,0.0,-1.31,-0.0,0.0,0.0,0.7777,Ready,Keep in weekly readout
+SKU021-DEA,Winches 3,Winches,Dealer,372.85,372.85,0.0,-1.24,-0.0,0.0,0.0,0.6267,Needs review,Keep in weekly readout
+SKU021-MAR,Winches 3,Winches,Marketplace,407.79,407.79,0.0,-1.32,-0.0,0.0,0.0,0.7369,Ready,Keep in weekly readout
+SKU022-RET,Drivetrain 1,Drivetrain,Retail DTC,463.43,463.43,0.0,-0.86,-0.0,0.0,0.0,0.7586,Needs review,Keep in weekly readout
+SKU022-DEA,Drivetrain 1,Drivetrain,Dealer,497.05,497.05,0.0,-0.82,-0.0,0.0,0.0,0.5983,Ready,Keep in weekly readout
+SKU022-MAR,Drivetrain 1,Drivetrain,Marketplace,528.53,528.53,0.0,-0.78,-0.0,0.0,0.0,0.7943,Ready,Keep in weekly readout
+SKU023-RET,Drivetrain 2,Drivetrain,Retail DTC,471.82,471.82,0.0,-0.67,-0.0,0.0,0.0,0.8093,Ready,Keep in weekly readout
+SKU023-DEA,Drivetrain 2,Drivetrain,Dealer,492.49,492.49,0.0,-0.79,-0.0,0.0,0.0,0.703,Ready,Keep in weekly readout
+SKU023-MAR,Drivetrain 2,Drivetrain,Marketplace,523.69,523.69,0.0,-0.68,-0.0,0.0,0.0,0.7725,Ready,Align dealer and marketplace rule logic
+SKU024-RET,Drivetrain 3,Drivetrain,Retail DTC,581.87,581.87,0.0,-0.85,-0.0,0.0,0.0,0.8046,Ready,Keep in weekly readout
+SKU024-MAR,Drivetrain 3,Drivetrain,Marketplace,639.58,639.58,0.0,-0.86,-0.0,0.0,0.0,0.7401,Ready,Keep in weekly readout

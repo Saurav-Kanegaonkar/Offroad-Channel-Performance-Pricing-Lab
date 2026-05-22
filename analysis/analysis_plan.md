@@ -1,6 +1,6 @@
 # Analysis Plan
 
-1. Aggregate daily metrics at product channel grain.
-2. Join events and action candidates to find high-risk operating segments.
-3. Rank the queue by risk, quality, and estimated impact.
-4. Convert the top issues into stakeholder-ready recommendations.
+1. Join product, channel, weekly demand, margin, competitor, and pricing rule inputs.
+2. Score each product-channel on revenue trend, margin leakage, conversion gap, competitive pressure, channel conflict, and execution readiness.
+3. Estimate pricing scenarios with elasticity assumptions by category and guardrail each recommendation against MAP and margin constraints.
+4. Convert approved opportunities into a pricing-system execution queue with required data inputs and QA flags.

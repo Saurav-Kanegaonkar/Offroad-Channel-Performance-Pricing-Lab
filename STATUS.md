@@ -1,7 +1,7 @@
 # Status
 
-- Project: Offroad Channel Performance Pricing Lab
-- GitHub: https://github.com/Saurav-Kanegaonkar/Offroad-Channel-Performance-Pricing-Lab
-- Status: complete
-- Resume Link Ready: Yes
-- Last update: Created to locked pipeline standards with multiple data sources, analysis artifacts, scripts, screenshot, and distinct artifact framing.
+- Status: upgraded through the Portfolio Artifact Upgrade Workflow.
+- Artifact type: commercial pricing operating lab with three distinct surfaces.
+- Data: reproducible synthetic operating model.
+- Build: static HTML, CSS, and JavaScript.
+- Last generation command: `python3 scripts/score_operating_data.py`.

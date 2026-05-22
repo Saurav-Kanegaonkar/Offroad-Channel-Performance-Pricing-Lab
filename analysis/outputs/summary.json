@@ -1,0 +1,46 @@
+{
+  "product_channel_records": 72,
+  "weekly_rows": 1440,
+  "channels": [
+    "Retail DTC",
+    "Dealer",
+    "Marketplace"
+  ],
+  "categories": [
+    "Portal Gear Lifts",
+    "Axles",
+    "Tires and Wheels",
+    "Suspension",
+    "Protection",
+    "Windshields",
+    "Winches",
+    "Drivetrain"
+  ],
+  "top_opportunity": {
+    "entity_id": "SKU019-RET",
+    "product_name": "Winches 1",
+    "category": "Winches",
+    "channel": "Retail DTC",
+    "win_loss": "Loss",
+    "opportunity_type": "Margin leakage",
+    "priority_score": 19.6,
+    "six_week_revenue": 264313.21,
+    "six_week_margin": 76864.76,
+    "margin_rate": 0.2908,
+    "conversion_rate": 0.0349,
+    "revenue_trend": -0.1586,
+    "competitor_price_index": 0.9483,
+    "discount_rate": 0.0463,
+    "estimated_margin_leakage": 18288.0,
+    "forecast_revenue_lift": 21138.96,
+    "forecast_margin_lift": 6147.41,
+    "primary_action": "Raise floor price with MAP guardrail",
+    "owner": "Channel Sales"
+  },
+  "top_queue_margin_lift": 59859.49,
+  "ready_pricefx_actions": 61,
+  "review_pricefx_actions": 11,
+  "largest_watch_area": "Margin leakage",
+  "estimated_total_revenue": 65963939.47,
+  "estimated_total_margin": 24881565.73
+}

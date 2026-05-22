@@ -2,14 +2,14 @@
 
 ## What I analyzed
 
-I joined 5,040 daily metric rows, 760 source events, and 220 action candidates for offroad retail channel pricing analytics.
+I modeled 1,440 weekly product-channel rows across Retail DTC, Dealer, and Marketplace channels for off-road accessory categories.
 
 ## Findings
 
-- The highest-priority product channel is PRO008 with a priority score of 100.67.
-- The top queue combines 50.0 average risk with 80.4 quality score and $887,378 estimated impact.
-- The strongest use case is turning repeated stakeholder questions into a ranked operating digest.
+- Highest-priority opportunity: Winches 1 in Retail DTC with a priority score of 19.6.
+- Estimated near-term margin lift from the ranked queue: $59,859.
+- The largest watch area is Margin leakage, where competitive pressure and margin guardrails need a combined readout.
 
 ## Recommendation
 
-Prioritize the top queue before scaling more dashboards. The project should help leaders decide which product channel risks need action, validation, or monitoring.
+Run the weekly operating cadence from the opportunity queue, then move only approved price changes into the execution queue after MAP, cost, and channel rule QA.
